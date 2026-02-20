@@ -1,0 +1,10 @@
+
+services:
+
+  app:
+    build:
+      dockerfile: Dockerfile
+    container_name: env_playground
+    environment:
+      - IMAGE=${IMAGE}
+      - TYPE=static

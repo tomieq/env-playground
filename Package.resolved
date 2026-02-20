@@ -1,0 +1,24 @@
+{
+  "originHash" : "1279e1db94d97ecee2f322d782de1b2b753821fe4bbbf0b89383be4e636bef05",
+  "pins" : [
+    {
+      "identity" : "env",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tomieq/Env",
+      "state" : {
+        "revision" : "b4c94cec85b6940bf09a430bb734711f682185ee",
+        "version" : "1.0.3"
+      }
+    },
+    {
+      "identity" : "swiftextensions",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tomieq/SwiftExtensions",
+      "state" : {
+        "revision" : "c619b4f1e65c9196f8f3f2d87b2cf38db768e3de",
+        "version" : "1.30.0"
+      }
+    }
+  ],
+  "version" : 3
+}
